@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Social App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="signupSection" class="card">
+            <h2  class="button-container" >Create Account</h2>
+            <form id="signupForm">
+                <input type="text" id="signupName" placeholder="Full Name" required>
+                <input type="email" id="signupEmail" placeholder="Email" required>
+                <input type="password" id="signupPassword" placeholder="Password" required>
+                <button type="submit">Signup</button>
+            </form>
+            <p>Already have an account? <span id="Login">Login</span></p>
+        </div>
+
+        
+        <div id="loginSection" class="card" style="display:none;">
+            <h2 class="button-container">  Sign In</h2>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <span id="goToSignup">Signup</span></p>
+        </div>
+
+        
+        <div id="dashboard" class="card" style="display:none;">
+            <div class="topbar">
+                <h2>Hello, <span id="userName"></span>  <h1 id="main" >Dashboard </h1>    </h2>
+                <button onclick="logout()" class="logoutBtn">Logout</button>
+            </div>
+
+            <h3>Create Post</h3>
+            <input type="text "  placeholder="Post Name">
+            <form id="postForm">
+                <textarea id="postContent" placeholder="Descriptions?" required></textarea>
+                <input type="file"  id="postImage" accept="image/*">
+                <div class="button-container">    <button type="submit" class="postBtn">Post</button>    </div>
+                
+                   </form>
+        
+        
+
+            <h3>Your Feed</h3>
+            <div id="feed"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
